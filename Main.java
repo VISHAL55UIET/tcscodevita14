@@ -1,8 +1,10 @@
 import java.util.*;
 public class Main{
-    static class arr {
+
+   public  static class arr {
         int UUID, MAX,arrival,power,amount,ans,min;
     }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int m = sc.nextInt(), k = sc.nextInt();
@@ -37,6 +39,7 @@ public class Main{
         }
         System.out.println(leftAmount +" " +left);
     }
+
    public  static int solve1(List<arr>total,TreeSet<arr> fastmove, int[] MAXANS, int t) {
         int longest=0;
         for(int c = 1;c < MAXANS.length; c++){
@@ -57,6 +60,7 @@ public class Main{
         }
         return longest;
     }
+    
     public static int solve2(TreeSet<arr> fastmove, int t) {
         int count = 0;
         Iterator<arr> brr = fastmove.iterator();

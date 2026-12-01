@@ -3,7 +3,8 @@ import java.util.*;
 public class Building {
    public  static long solve1(int[][] ans, int[][] arr, int brr, int min) {
     ArrayList<Integer>list =  new ArrayList<>();
-        long total = 0;   // make a new arraylist<>();
+        long total = 0;
+
         for (int b = 1; b <= brr; b++) {
             int balance = 0;
             int need = 0;
@@ -16,6 +17,7 @@ public class Building {
         }
         return total;
     }
+    
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int brr = sc.nextInt(),max = sc.nextInt(),min = sc.nextInt();
