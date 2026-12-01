@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# Build folders
+out/
+target/
+build/
