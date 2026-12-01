@@ -1,34 +1,5 @@
 import java.util.*;
 public class Main{
-     public class Pair implements Comparable<Pair> {
-    int node;
-    int cost;
-    Pair(int node, int cost) {
-        this.node = node;
-        this.cost = cost;
-    }
-    @Override
-    public int compareTo(Pair other) {
-        return Integer.compare(this.cost, other.cost);
-    }
-}
-public class Triplet implements Comparable<Triplet> {
-    int node;
-    int cost;
-    int stops;
-    Triplet(int node, int cost, int stops) {
-        this.node = node;
-        this.cost = cost;
-        this.stops = stops;
-    }
-    @Override
-    public int compareTo(Triplet other) {
-        if (this.cost != other.cost) {
-            return Integer.compare(this.cost, other.cost);
-        }
-        return Integer.compare(this.stops, other.stops); // tie par kam stops pehle
-    }
-}
     static class arr {
         int UUID, MAX,arrival,power,amount,ans,min;
     }
