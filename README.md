@@ -1,1 +1,1 @@
-tcse codevita session14 solve 3/6.
+tcse codevita session14 solve 3/6
